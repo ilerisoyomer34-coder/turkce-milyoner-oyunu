@@ -1,0 +1,1200 @@
+{
+"Q": [
+[
+"Kitap ve kitabı sözcüklerini alt alta düşün. Hangi harf farklı?",
+"Sen, ke dedin. Ke sesi başta duruyor ve iki biçimde de aynı kalıyor.",
+"Sen, be dedin. Be sesi değişen ses değil, değişimin sonucu. Soru, kökteki sesi soruyor.",
+"Sen, te dedin. Te sesi iki biçimde de yerinde duruyor.",
+"Doğru cevap, pe.",
+"Kitap sözcüğünün sonundaki pe, ünlüyle başlayan ek gelince be olur."
+],
+[
+"Önce burun, sonra burnum de. Sözcüğün neresi kısaldı?",
+"Sen, İlk u dedin. İlk u yerinde. Burnum sözcüğü hâlâ bu ile başlıyor.",
+"Sen, ü dedin. Burun sözcüğünde ü sesi yok.",
+"Sen, ı dedin. Burun sözcüğünde ı sesi yok.",
+"Doğru cevap, İkinci u.",
+"Burun artı um biçiminde ikinci hecedeki u düşer ve burnum oluşur."
+],
+[
+"Ekin ilk sesini belirleyen şey, sözcüğün son sesidir.",
+"Sen, Park tek hecelidir dedin. Hece sayısı ekin te ile başlamasını etkilemez. Ev de tek hecelidir ama evde yazılır.",
+"Sen, Park ünlüyle başlar dedin. Park ünlüyle değil, pe sesi ünsüzüyle başlar.",
+"Sen, Park bir yer adıdır dedin. Yer adı olması sesi değiştirmez. Okul da yer adıdır ama okulda yazılır.",
+"Doğru cevap, Park sert ünsüzle biter.",
+"Parkın sonundaki sert ke, ekin başındaki de sesinin te olmasını gerektirir."
+],
+[
+"Yor eki, kendinden önceki geniş ünlüyü daraltır. e daralınca hangi ses olur?",
+"Sen, beklıyor dedin. Bekle ince ünlülüdür. e daralınca ı değil, i olur.",
+"Sen, bekleyiyor dedin. Araya ye girmez. Fiilin son ünlüsü daralır.",
+"Sen, bekleyor dedin. E olduğu gibi kalamaz, yor ekinden önce daralır.",
+"Doğru cevap, bekliyor.",
+"Bekle fiilinin sonundaki e, yor ekinden önce i olur."
+],
+[
+"Çiçek sözcüğünün son sesine bak. Ünlüyle başlayan ek gelince ne oldu?",
+"Sen, çe, ce dedin. Çiçek çe ile başlar ama değişen ses sondadır. çe sesi yerinde duruyor.",
+"Sen, te, de dedin. Çiçek sözcüğünde te sesi yok.",
+"Sen, ke, ge dedin. Ke, ge sesi değişimi, ne sesinden sonra olur: renk, rengi. Burada ke sesi iki ünlü arasında kaldı.",
+"Doğru cevap, ke, yumuşak ge.",
+"Çiçek artı i birleşirken sondaki ke, yumuşak ge olur. İlk çe sesi değişmez."
+],
+[
+"Sözcüklerin eksiz hâlini söyle. Hangisi iki heceli?",
+"Sen, saçım dedin. Saç tek hecelidir. Düşecek ikinci hecesi yok.",
+"Sen, kolum dedin. Kol tek hecelidir. Düşecek ikinci hecesi yok.",
+"Sen, dizim dedin. Diz tek hecelidir. Düşecek ikinci hecesi yok.",
+"Doğru cevap, omzum.",
+"Ağız, ağzım ve omuz, omzum örneklerinde ikinci hecedeki dar ünlü düşer."
+],
+[
+"Simit sözcüğü sert mi, yumuşak mı bir sesle bitiyor? Ek ona uyar.",
+"Sen, Simidci Ali dedin. Kökün te sesi değişmez, çünkü ek ünsüzle başlıyor.",
+"Sen, Simiçi Ali dedin. Kökün te sesi düşmez, yazıda da görünür.",
+"Sen, Simidçi Ali dedin. Ekin çe olması doğru ama kökün te sesi de olmaz.",
+"Doğru cevap, Simitçi Ali.",
+"Simit sözcüğünün sonundaki te sesi serttir. Meslek bildiren ek çi olur."
+],
+[
+"Ünlüyle biten sözcüğe ünlüyle başlayan ek gelirse araya bir ses girer. Hangi sözcük ünlüyle bitiyor?",
+"Sen, bıraktı dedin. Bıraktı sözcüğünde ye sesi yok. Orada ekin de sesi te olmuş.",
+"Sen, Hiçbirine dedin. Bir sözcükte ye var. Eki ayırınca görürsün.",
+"Sen, kalemi dedin. Kalem ünsüzle biter. Ek doğrudan eklenir, ye sesi gerekmez.",
+"Doğru cevap, masaya.",
+"Masa ile a arasına ye girer. Kalem ünsüzle bittiği için bu sese gerek duymaz."
+],
+[
+"Her fiilin kökünü bul. Hangisi a veya e ile bitiyor?",
+"Sen, okuyor dedin. Kök oku biçimindedir. Sondaki u zaten dar, daralacak ünlü yok.",
+"Sen, koşuyor dedin. Kök koş ünsüzle biter. Aradaki u yardımcı ünlüdür.",
+"Sen, taşıyor dedin. Kök taşı biçimindedir. Sondaki ı zaten dar.",
+"Doğru cevap, başlıyor.",
+"Başla fiilindeki a, ı olur. Taşı ve oku zaten dar ünlüyle biter. Koş ise ünsüzle biter."
+],
+[
+"Sözcükleri eksiz söyle: renk ve bilek. Son sesleri neye dönüştü?",
+"Sen, İkisinde de ünlü düşer dedin. Ünlü sayısı azalmadı. Değişen ses, kökün sonundaki ke.",
+"Sen, İkisinde de ke, yumuşak ge olur dedin. Rengi sözcüğünde ke, yumuşak ge değil ge oldu.",
+"Seçtiğin şık doğru değil. Ekler yalnızca bir ünlü. Sertleşecek ünsüzleri yok.",
+"Doğru cevap, yeşil yanan şık.",
+"Renk, rengi örneğinde ke, ge olur. Bilek, bileği örneğinde ke, yumuşak ge olur. İkisi de yumuşamadır."
+],
+[
+"Önce kitap artı cı, sonra kitap artı ım birleşimini yap. Değişen ses kökte mi, ekte mi?",
+"Sen, Kökte, ekte dedin. Sıra ters. Kitapçı sözcüğünde kök aynı, ek değişti.",
+"Sen, İkisinde de ekte dedin. Kitabım sözcüğünde ek aynı kaldı, kökün pe sesi değişti.",
+"Sen, İkisinde de kökte dedin. Kitapçı sözcüğünde kök kitap olarak kaldı.",
+"Doğru cevap, Ekte, kökte.",
+"Kitapçı sözcüğünde ekin ce sesi çe olur. Kitabım sözcüğünde kökün pe sesi be olur."
+],
+[
+"Üç sözcüğün eksiz hâlini bul: çocuk, burun, kana. Sırayla ne değişti?",
+"Seçtiğin şık doğru değil. Çocuğun sözcüğünde daralma yok, ke sesi yumuşak ge oldu.",
+"Sen, Yumuşama, daralma, düşme dedin. Son iki olayın yeri ters. Burnu ünlü düşmesi, kanıyor daralmadır.",
+"Sen, Düşme, daralma, yumuşama dedin. Çocuğun sözcüğünde ünlü düşmedi. İki ünlü de yerinde.",
+"Doğru cevap, Yumuşama, düşme, daralma.",
+"Çocuk, çocuğun (ke, yumuşak ge), burun, burnu (u düşer), kana, kanıyor (a, ı)."
+],
+[
+"Sert ünsüz iki ünlü arasında kalınca yumuşar. çe sesi yumuşayınca hangi ses olur?",
+"Sen, ağaçı dedin. Çe sesi bu biçimde kalmaz, ünlüyle başlayan ek onu yumuşatır.",
+"Sen, ağaşı dedin. Şe, çe sesinin yumuşak karşılığı değildir.",
+"Sen, ağçı dedin. Ünlü düşmedi. Ağaç sözcüğünün iki a sesi de kalır.",
+"Doğru cevap, ağacı.",
+"Ağaç sözcüğünün sonundaki çe, ünlüyle başlayan ekin önünde ce olur."
+],
+[
+"Sözcüğü ikiye ayır: sınıf ve kalan bölüm.",
+"Sen, da dedin. Sınıf sert fe ile biter. Ek da olarak kalamaz.",
+"Sen, a dedin. Ek yalnız a olsaydı sözcük sınıfa olurdu.",
+"Sen, tan dedin. Tan ayrılma ekidir. Sözcük sınıftan olurdu.",
+"Doğru cevap, ta.",
+"Sınıf sözcüğü sert fe ile bittiği için bulunma eki ta olur."
+],
+[
+"Önce şehir, sonra şehrin de. İkinci hecede ne eksildi?",
+"Sen, e dedin. E ilk hecede duruyor: şeh.",
+"Sen, he dedin. He sesi yerinde duruyor: şehrin.",
+"Sen, re dedin. Re sesi yerinde duruyor. Yalnızca yeri he sesinin yanına kaydı.",
+"Doğru cevap, i.",
+"Şehir artı in birleşirken ikinci hecedeki i düşer. Şehrin içindeki i eke aittir."
+],
+[
+"Fiillerin köklerini bul. Hangisi a ile bitiyor?",
+"Sen, biliyor dedin. Bil ünsüzle biter. Aradaki i yardımcı ünlüdür.",
+"Sen, görüyor dedin. Gör ünsüzle biter. Kökte a sesi de yok.",
+"Sen, yürüyor dedin. Yürü fiilinin son sesi ü zaten dardır.",
+"Doğru cevap, arıyor.",
+"Ara fiilinin sonundaki a, yor ekiyle ı olur."
+],
+[
+"Sözcüğü üçe ayır: kapı, araya giren ses, a.",
+"Sen, şe dedin. Şe sesi yedişer gibi sayılarda araya girer.",
+"Sen, ne dedin. Ne sesi kapının sözcüğünde araya girer. Burada ek a.",
+"Sen, se dedin. Se sesi kapısı sözcüğünde araya girer. Burada ek a.",
+"Doğru cevap, ye.",
+"Kapı ünlüyle biter, a ünlüyle başlar. İki ünlünün arasına ye girer."
+],
+[
+"Yumuşama için ekin ünlüyle başlaması gerekir. Hangisinde öyle?",
+"Sen, tatsız dedin. Sız eki ünsüzle başlar, te sesi korunur.",
+"Sen, tattan dedin. Tan eki ünsüzle başlar, te sesi korunur.",
+"Sen, tatlı dedin. Lı eki ünsüzle başlar, te sesi korunur.",
+"Doğru cevap, tadı.",
+"Tadı biçiminde son te, de olur. Diğer biçimlerde kökün te sesi korunur."
+],
+[
+"Kökleri sert ünsüzle biten ikiliyi ara: çe, fe, he, ke, pe, se, şe, te.",
+"Sen, yolcu ve avcı dedin. Yol ve av yumuşak ünsüzle biter. İki ek de ce ile kalmış.",
+"Sen, aşçı ve demirci dedin. Aşçı uygun ama demir yumuşak re ile biter.",
+"Sen, balcı ve sütçü dedin. Sütçü uygun ama bal yumuşak le ile biter.",
+"Doğru cevap, aşçı ve sütçü.",
+"Aş sonundaki şe ve süt sonundaki te, ekin çe ile başlamasını sağlar."
+],
+[
+"Küçük sözcüğünün son ke sesi hangisinde tamamen kaybolmuş?",
+"Sen, küçüğü dedin. Küçüğü sözcüğünde ke sesi kaybolmadı, yumuşayıp yumuşak ge oldu.",
+"Sen, küçükler dedin. Küçükler sözcüğünde ke sesi yerinde duruyor.",
+"Sen, küçükçe dedin. Küçükçe sözcüğünde ke sesi yerinde duruyor.",
+"Doğru cevap, küçücük.",
+"Küçük artı cük birleşiminde kökün sonundaki ke sesi düşer. Küçüğü biçiminde ke sesi yumuşar."
+],
+[
+"His ve etmek sözcüklerini ayrı say. Birleşince fazladan bir ses var mı?",
+"Sen, Ünsüz yumuşaması dedin. Yumuşamada ses başka sese dönüşür. Burada se sesi sayısı arttı.",
+"Sen, Ünsüz düşmesi dedin. Ses eksilmedi, tersine arttı.",
+"Sen, Ünlü daralması dedin. Daralma ünlülerde olur. Burada artan ses ünsüz.",
+"Doğru cevap, Ünsüz türemesi.",
+"His ve etmek birleşirken bir se sesi daha ortaya çıkar. Bu olaya ünsüz türemesi denir."
+],
+[
+"Kökleri düşün: dinle, söyle, başla, gül. Hangisi hem e ile biter hem yuvarlak ünlülüdür?",
+"Sen, dinliyor dedin. Dinle fiilinde e, ü değil i olur.",
+"Sen, başlıyor dedin. Başla fiili e ile değil a ile biter.",
+"Sen, gülüyor dedin. Gül ünsüzle biter. Buradaki ü yardımcı ünlüdür.",
+"Doğru cevap, söylüyor.",
+"Söyle, söylüyor biçiminde e, ü olur. Dinle fiilinde e, i olur. Gül ünsüzle biter."
+],
+[
+"Çürütmek, uymayan örnek bulmaktır. Robotu sözcüğündeki te sesi ne yaptı?",
+"Sen, Robot iki hecelidir dedin. Robot gerçekten iki hecelidir. Cümle bunu çürütmez.",
+"Sen, Kutu ünlüyle biter dedin. Kutu gerçekten ünlüyle biter. Cümle bunu çürütmez.",
+"Seçtiğin şık doğru değil. Kutuya sözcüğünde ye sesi gerçekten var. Cümle bunu destekler.",
+"Doğru cevap, yeşil yanan şık.",
+"Robot artı u, robotu örneğinde te sesi korunur. Her te ile biten sözcük yumuşamaz."
+],
+[
+"Kitaplığı sözcüğündeki her sert ünsüze tek tek bak. Hangisi iki ünlü arasında kaldı?",
+"Sen, Yalnızca pe sesi yumuşar dedin. Pe, lık ekinin le sesinden önce geliyor. Yumuşamadı.",
+"Sen, Hem pe sesi hem ke sesi yumuşar dedin. Ke sesi yumuşadı ama pe sesi aynen kaldı.",
+"Sen, İki ünsüz de korunur dedin. Ke sesi korunmadı, yumuşak ge oldu.",
+"Doğru cevap, yeşil yanan şık.",
+"Kitap artı lık, kitaplık olurken pe sesi korunur. Kitaplık artı ı, kitaplığı olurken ke, yumuşak ge olur."
+],
+[
+"Te sesi yumuşayınca hangi ses olur?",
+"Sen, kanatı dedin. Kanat sözcüğü ünlüyle başlayan ek alınca te olarak kalmaz.",
+"Sen, kanada dedin. Ek ı, ama bu sözcüğün sonunda a var.",
+"Sen, kanattı dedin. Fazladan bir te sesi türemez. te sesi yumuşar.",
+"Doğru cevap, kanadı.",
+"Kanat sözcüğüne ı gelince te sesi yumuşayarak de olur."
+],
+[
+"Ek hem sertliğe hem inceliğe uyar. Otobüs hangi sesle bitiyor, son ünlüsü ince mi?",
+"Sen, den dedin. Otobüs sert se ile biter. Ek de ile başlayamaz.",
+"Sen, tan dedin. Otobüsün son ünlüsü ü incedir. Ek de ince olmalı.",
+"Sen, te dedin. Te bulunma ekidir. Cümlede otobüsten ayrılma anlatılıyor.",
+"Doğru cevap, ten.",
+"Otobüs sert se ile biter. Ayrılma eki bu yüzden ten biçimini alır."
+],
+[
+"Akıl iki heceli. Aklım kaç ünlüsünü korudu?",
+"Sen, Ünlü türemesi dedin. Yeni ünlü gelmedi. Kökteki ünlü eksildi.",
+"Sen, Ünsüz türemesi dedin. Yeni ünsüz gelmedi. ke ve le zaten kökte vardı.",
+"Sen, Ünsüz düşmesi dedin. Ke ve le sesi yerinde duruyor. Eksilen ses ünlü.",
+"Doğru cevap, Ünlü düşmesi.",
+"Akıl artı ım birleşirken kökün ikinci hecesindeki ı düşer."
+],
+[
+"İzle fiilinin sonundaki e daralacak. İnce ve düz dar ünlü hangisi?",
+"Sen, izlüyor dedin. İzle düz ünlülüdür. ü yuvarlak olduğu için uymaz.",
+"Sen, izleyiyor dedin. Araya ye girmez, son ünlü daralır.",
+"Sen, izleyor dedin. E, yor ekinden önce olduğu gibi kalmaz.",
+"Doğru cevap, izliyor.",
+"İzle fiilindeki son e daralarak i olur."
+],
+[
+"Hangi sözcüğün kökü pe ile bitiyor?",
+"Sen, açtım dedin. Aç fiilinde pe sesi yok. Orada ek sertleşmiş.",
+"Sen, Hiçbirinde dedin. Bir sözcüğün eksiz hâline bak: dolap.",
+"Sen, İkisinde de dedin. Açtım sözcüğünde pe ve be sesi yok.",
+"Doğru cevap, dolabı.",
+"Dolap, dolabı örneğinde pe, be olur. Açtım sözcüğünde ise ekin başı sertleşir."
+],
+[
+"Balık hangi sesle bitiyor? Ekin ce sesi ona uyar.",
+"Sen, Balıkçı ve daralma dedin. Yazım doğru ama gerekçe yanlış. Daralma ünlülerde ve yor ekinde olur.",
+"Sen, Balıkcı ve değişim yok dedin. Balık sert ke ile biter. Ek ce ile kalamaz.",
+"Sen, Balığcı ve yumuşama dedin. Ke sesi yumuşamaz, çünkü ek ünsüzle başlıyor.",
+"Doğru cevap, Balıkçı ve sertleşme.",
+"Balık sert ke ile biter. Bu nedenle meslek eki çı olur ve kökteki ke sesi korunur."
+],
+[
+"Eki çıkar. Hangi sözcükte ye sesi hâlâ duruyor?",
+"Sen, odaya dedin. Kök oda. ye, a ekinden önce sonradan geldi.",
+"Sen, suyu dedin. Kök su. ye, u ekinden önce sonradan geldi.",
+"Sen, kediye dedin. Kök kedi. ye, e ekinden önce sonradan geldi.",
+"Doğru cevap, kaya.",
+"Kaya sözcüğünde ye sesi köktedir. Diğerlerinde ye sesi iki ünlüyü bağlar."
+],
+[
+"Az ve cık arasında kalan harfi bul.",
+"Sen, a dedin. İlk a kökün kendi sesi, sonradan gelmedi.",
+"Sen, i dedin. Azıcık sözcüğünde i yok. Ünlüler kalın.",
+"Sen, ce dedin. Ce zaten cık ekinin kendi sesi.",
+"Doğru cevap, ı.",
+"Az artı cık, azıcık olurken arada ı belirir. Bu, ünlü türemesidir."
+],
+[
+"Kayıp sözcüğünü kaybol ile karşılaştır. Biri kayboldu, biri değişti.",
+"Seçtiğin şık doğru değil. Pe sesi düşmedi, be olarak duruyor. ı da türemedi, kayboldu.",
+"Sen, a düşer, pe sesi sertleşir dedin. A yerinde duruyor. pe sesi sertleşmedi, zaten sertti.",
+"Sen, ı daralır, ye sesi düşer dedin. I daralmaz, zaten dardır. ye sesi de yerinde duruyor.",
+"Doğru cevap, ı düşer, pe sesi yumuşar.",
+"Kayıp, kayb bölümünde ı kaybolur ve pe, be olur. Sonuçta kayboldu biçimi ortaya çıkar."
+],
+[
+"Hangi sözcük iki sözcükten oluşuyor?",
+"Sen, anne dedin. Anne tek sözcüktür. Çift ne sesi baştan beri vardır.",
+"Sen, elli dedin. Elli tek sözcüktür. Çift le sesi baştan beri vardır.",
+"Sen, belli dedin. Belli iki sözcüğün birleşmesiyle oluşmadı. Ses türemedi.",
+"Doğru cevap, affetmek.",
+"Af artı etmek, affetmek olurken bir fe sesi türer. Diğer sözcüklerde çift ünsüz zaten vardır."
+],
+[
+"Aynı sözcükte hem ekin sertleştiği hem son ke sesinin değiştiği yeri ara.",
+"Sen, yurtta dedin. Yurtta sözcüğünde yalnız sertleşme var.",
+"Sen, masada dedin. Masada sözcüğünde değişen ses yok.",
+"Sen, yurdu dedin. Yurdu sözcüğünde yalnız yumuşama var.",
+"Doğru cevap, kitapçığı.",
+"Kitap artı cık, kitapçık olurken ce, çe olur. Kitapçık artı ı, kitapçığı olurken ke, yumuşak ge olur."
+],
+[
+"Her sözcüğü köküne ayır: ufak, dal, öt, kuş.",
+"Seçtiğin şık doğru değil. Dal yumuşak le ile biter. Ek da olarak kaldı.",
+"Seçtiğin şık doğru değil. Öt ünsüzle biter. Kökte daralacak e yok.",
+"Seçtiğin şık doğru değil. Şe sesi kuş sözcüğünün kendi sesi.",
+"Doğru cevap, yeşil yanan şık.",
+"Ufak artı cık, ufacık olur. Öt ünsüzle bittiği için ötüyor biçiminde daralma olmaz. Dalda ekin de sesi korunur."
+],
+[
+"Ke sesi iki ünlü arasında kalınca hangi sese dönüşür?",
+"Sen, bebegi dedin. Ke, ge sesi değişimi genellikle ne sesinden sonra olur. Burada ke sesi iki ünlü arasında.",
+"Sen, bebeki dedin. Ke sesi iki ünlü arasında sert kalmadı.",
+"Sen, bebeci dedin. Ce, çe sesinin yumuşak karşılığıdır.",
+"Doğru cevap, bebeği.",
+"Bebek artı i, bebeği olurken ke, yumuşak ge olur."
+],
+[
+"Diş hangi sesle bitiyor? Ek o sese uyar.",
+"Sen, şe dedin. Şe köke ait: diş.",
+"Sen, ce dedin. Ce, sert ünsüzden sonra kalamaz. Diş sert şe ile biter.",
+"Sen, te dedin. Meslek eki te ile başlamaz.",
+"Doğru cevap, çe.",
+"Diş sert şe ile bittiği için ekin başında çe sesi bulunur."
+],
+[
+"Yüzümüzdeki organın adını tek başına söyle.",
+"Sen, ağz dedin. Türkçede ağz diye bir yalın sözcük yok. Düşen ünlüyü geri koy.",
+"Sen, ağrı dedin. Ağrı başka bir sözcük, anlamı farklı.",
+"Sen, ağ dedin. Ağ başka bir sözcük, anlamı farklı.",
+"Doğru cevap, ağız.",
+"Ağız sözcüğünün ikinci hecesindeki ı düşünce ağz biçimi kalır."
+],
+[
+"Kökleri bul. Yalnız biri a ile bitiyor.",
+"Sen, koşuyor dedin. Koş ünsüzle biter. u yardımcı ünlüdür.",
+"Sen, yüzüyor dedin. Yüz ünsüzle biter. ü yardımcı ünlüdür.",
+"Sen, gülüyor dedin. Gül ünsüzle biter. ü yardımcı ünlüdür.",
+"Doğru cevap, zıplıyor.",
+"Zıpla fiilinin a sesi ı olur. Koş, gül ve yüz ünsüzle biter."
+],
+[
+"Orman ve ağaç sözcüklerinin son seslerini karşılaştır.",
+"Sen, ta ve da dedin. Sıra ters. ne sesi yumuşak, çe sesi serttir.",
+"Sen, ta ve ta dedin. Orman yumuşak ne ile biter, ek ta olamaz.",
+"Sen, da ve da dedin. Ağaç sert çe ile biter, ek da kalamaz.",
+"Doğru cevap, da ve ta.",
+"Orman ne ile bittiği için ormanda, ağaç sert çe ile bittiği için ağaçta yazılır."
+],
+[
+"Geçmiş zaman eki olan sözcük yüklemdir. Cümlenin sonuna bak.",
+"Sen, yağmur dedin. Yağmur eylem değil, ad. Geçmiş zaman eki almamış.",
+"Sen, yağınca dedin. Yağınca ınca eki almış, geçmiş zaman eki değil.",
+"Sen, eve dedin. Eve yönelme eki almış.",
+"Doğru cevap, koştuk.",
+"Koş fiilinin sonundaki şe sesi serttir. Bu yüzden geçmiş zaman eki tu biçimindedir."
+],
+[
+"Tek heceli sözcüklerin çoğunda son ses korunur.",
+"Sen, dolabı dedin. Dolap, dolabı olurken pe sesi değişti.",
+"Sen, kitabı dedin. Kitap, kitabı olurken pe sesi değişti.",
+"Sen, cevabı dedin. Cevap, cevabı olurken pe sesi değişti.",
+"Doğru cevap, ipi.",
+"İp artı i, ipi olur. Kitap, dolap ve cevap sözcüklerinin sonundaki pe sesi ise be olur."
+],
+[
+"Minik sözcüğünde kaç ke var? Minicik sözcüğünde ilk ke sesi nerede?",
+"Sen, İlk i sesi düşmüştür dedin. İlk i yerinde: mi ni cik.",
+"Seçtiğin şık doğru değil. Sözcükte yumuşak ge sesi yok.",
+"Seçtiğin şık doğru değil. Sondaki ke, cik ekinin kendi sesi.",
+"Doğru cevap, yeşil yanan şık.",
+"Minik artı cik, minicik olurken kökün son ünsüzü olan ke sesi düşer."
+],
+[
+"Her birine benim diyerek ek getir: sabrım gibi. Hangisi hiç kısalmadı?",
+"Sen, fikir dedin. Fikir, fikrim olur, i düşer.",
+"Sen, sabır dedin. Sabır, sabrım olur, ı düşer.",
+"Sen, ömür dedin. Ömür, ömrüm olur, ü düşer.",
+"Doğru cevap, okul.",
+"Okulum sözcüğünde okulun iki ünlüsü de kalır. Sabrım, fikrim ve ömrüm biçimlerinde birer ünlü düşer."
+],
+[
+"Hak tek ke ile biter. Hakkı sözcüğündeki ikinci ke sesi nereden geldi?",
+"Sen, sütçü dedin. Sütçü sözcüğünde yeni ses yok, ek sertleşmiş.",
+"Sen, attı dedin. Attı sözcüğünde bir te köke, biri eke ait. Yeni ses türemedi.",
+"Sen, burnu dedin. Burnu sözcüğünde ses artmadı, ünlü düştü.",
+"Doğru cevap, sırrı.",
+"Hak artı ı, hakkı ve sır artı ı, sırrı biçimlerinde birer ünsüz türer. Attı biçiminde iki te sesi farklı parçalara aittir."
+],
+[
+"Sert ünsüzden sonra gelen ekin ce sesine bak.",
+"Sen, Her iki ekin sonunda dedin. Eklerin sonunda değişen ses yok.",
+"Sen, Göz kökünün içinde dedin. Göz kökü hiç değişmedi.",
+"Sen, Göz ile lük arasında dedin. Ze sesi yumuşak bir ünsüz, lük eki de aynen kaldı.",
+"Doğru cevap, Gözlük ile cü arasında.",
+"Gözlük sert ke ile biter. Bu yüzden cü eki çü olur. Göz artı lük bölümünde ze sesi korunur."
+],
+[
+"Her açıklamayı köke dönerek sına: çanta, aç, çıkar, defter.",
+"Seçtiğin şık doğru değil. Ye sesi düşmedi, araya girdi. Aç fiilinin çe sesi de aynı kaldı.",
+"Seçtiğin şık doğru değil. Te sesi türemedi, ekin de sesi değişti. Çıkardı sözcüğünde ünlü düşmesi yok.",
+"Seçtiğin şık doğru değil. Defterini sözcüğünde bütün e sesleri yerinde. çe sesi de düşmedi.",
+"Doğru cevap, yeşil yanan şık.",
+"Çanta artı ye artı ı biçiminde ye sesi iki ünlüyü bağlar. Aç sert çe ile bittiğinden geçmiş zaman eki tı olur."
+],
+[
+"Kökün son sesi yumuşar. Ekin i olarak verildiğini de unutma.",
+"Sen, kalpı dedin. Ek i olarak verilmiş. pe sesi de yumuşamalı.",
+"Sen, kalpi dedin. Pe sesi bu ekle birlikte korunmaz.",
+"Sen, kalbı dedin. Pe sesi yumuşamış ama ek i olmalıydı.",
+"Doğru cevap, kalbi.",
+"Kalp sözcüğündeki pe sesi yumuşayarak be olur. Sonuç kalbi olur."
+],
+[
+"Maç hangi sesle bitiyor? Cümle dan sonra anlamı istiyor.",
+"Sen, dan dedin. Maç sert çe ile biter. Ek de ile kalamaz.",
+"Sen, ta dedin. Ta bulunma eki. Sözcük maçta olurdu.",
+"Sen, da dedin. Da hem yumuşak kalmış hem bulunma eki.",
+"Doğru cevap, tan.",
+"Maç sert çe ile bittiği için ayrılma eki tan biçimini alır."
+],
+[
+"Boyun ve boynum sözcüklerini hecele.",
+"Sen, ye dedin. Ye sesi yerinde duruyor: boynum.",
+"Sen, o dedin. O yerinde duruyor: boy.",
+"Sen, ne dedin. Ne sesi yerinde duruyor: boynum.",
+"Doğru cevap, u.",
+"Boyun artı um, boynum olurken kökün ikinci hecesindeki u düşer."
+],
+[
+"Boya fiilini yor ile yüksek sesle söyle. İlk hecedeki o, ünlüyü yuvarlak yapar.",
+"Sen, ü dedin. Ü ince bir ünlü. Boya kalın ünlülüdür.",
+"Sen, ı dedin. I düz bir ünlü. İlk hecedeki o, yuvarlak ünlü ister.",
+"Sen, i dedin. İ ince bir ünlü. Boya kalın ünlülüdür.",
+"Doğru cevap, u.",
+"Boya, boyuyor örneğinde son a daralarak u olur."
+],
+[
+"Hangi ad ünlüyle bitiyor?",
+"Sen, bıraktım dedin. Bıraktım sözcüğünde ye sesi yok.",
+"Sen, Hiçbirinde dedin. Bir sözcükte ye var: hava ile ekin arasına bak.",
+"Sen, balonu dedin. Balon ünsüzle biter. ye sesi gerekmedi.",
+"Doğru cevap, havaya.",
+"Hava ile a arasına ye girer. Balonun son sesi ne olduğu için balonu biçiminde ye sesi gerekmez."
+],
+[
+"Her birine ı, i, u eki getirip söyle. Hangisi değişmiyor?",
+"Sen, bıçak dedin. Bıçak, bıçağı olur, ke sesi yumuşar.",
+"Sen, çorap dedin. Çorap, çorabı olur, pe sesi yumuşar.",
+"Sen, bilek dedin. Bilek, bileği olur, ke sesi yumuşar.",
+"Doğru cevap, top.",
+"Topu biçiminde pe sesi korunur. Bıçağı, bileği ve çorabı biçimlerinde son ünsüzler yumuşar."
+],
+[
+"İki sözcük de sert ünsüzle bitiyor. İki ek de aynı kurala uymalı.",
+"Sen, sokakda ve ağaçdan dedin. Sokak ve ağaç serttir. Ekler de ile başlayamaz.",
+"Sen, sokakda ve ağaçtan dedin. Ağaçtan doğru ama sokakda yanlış.",
+"Sen, sokakta ve ağaçdan dedin. Sokakta doğru ama ağaçdan yanlış.",
+"Doğru cevap, sokakta ve ağaçtan.",
+"Sokak ke ile, ağaç çe ile biter. İki ses de sert olduğu için ekler te ile başlar."
+],
+[
+"Bir artı cik ile biricik arasında kaç ses fark var?",
+"Sen, Ünlü daralması dedin. Daralmada var olan ünlü değişir. Burada yeni ünlü geldi.",
+"Sen, Ünsüz türemesi dedin. Gelen ses ünsüz değil, ünlü.",
+"Sen, Ünlü düşmesi dedin. Ünlü eksilmedi, arttı.",
+"Doğru cevap, Ünlü türemesi.",
+"Bir artı cik, biricik biçiminde kökle ek arasında yeni bir i duyulur."
+],
+[
+"Adım adım git: fikir, fikrim, fikrimi. Hangi adımda ünlü eksildi?",
+"Sen, Hiç dedin. Fikir iki ünlülü. Fikrim olurken kökten bir ünlü gitti.",
+"Sen, Üç dedin. Fikir sözcüğünde yalnız iki ünlü var. Üçü birden düşemez.",
+"Sen, İki dedin. Kökün ilk i sesi yerinde duruyor.",
+"Doğru cevap, Bir.",
+"Fikir artı im, fikrim olurken ikinci i düşer. Fikrim artı i, fikrimi aşamasında başka ünlü düşmez."
+],
+[
+"Kökler soğu ve ağla. Hangisi geniş ünlüyle bitiyor?",
+"Sen, Yalnız soğuyor dedin. Soğu fiilinin u sesi zaten dardır.",
+"Sen, Her ikisinde dedin. Ağlıyor uygun ama soğuyor sözcüğünde daralma yok.",
+"Sen, Hiçbirinde dedin. Ağla fiilinin a sesi ı oldu. Bu daralmadır.",
+"Doğru cevap, Yalnız ağlıyor.",
+"Ağla fiilinin sonundaki a, ı olur. Soğu fiilinin u sesi zaten fiilde vardır."
+],
+[
+"Eki çı, çi olan sözcüğü ara.",
+"Sen, sporcu dedin. Spor yumuşak re ile biter, ek cu kaldı.",
+"Sen, yüzücü dedin. Yüzücü sözcüğünde ek ünlüden sonra geliyor, ce sesi değişmedi.",
+"Sen, koşucu dedin. Koşucu sözcüğünde ce, u ünlüsünden sonra geliyor. Değişmedi.",
+"Doğru cevap, bisikletçi.",
+"Bisiklet sert te ile bittiği için ek çi olur. Koşucu sözcüğünde şe ile ce sesi arasında ünlü vardır."
+],
+[
+"Göğsüne ve taktı sözcüklerinde ne oldu? Biri ünlüyle, biri ekle ilgili.",
+"Sen, karnım ve gördü dedin. Karnım uygun ama gördü sözcüğünde ek yumuşak kaldı.",
+"Sen, ayağım ve güldü dedin. Ayağım sözcüğünde ünlü düşmesi değil, yumuşama var.",
+"Sen, kolum ve seçti dedin. Kolum sözcüğünde ünlü düşmesi yok.",
+"Doğru cevap, karnım ve baktı.",
+"Göğüs, göğsüne ve karın, karnım örneklerinde ünlü düşer. Tak ve bak fiillerinden sonra ek sertleşir."
+],
+[
+"Çe sesinin yumuşak karşılığını düşün.",
+"Sen, şe dedin. Şe, çe sesinin yumuşak karşılığı değil.",
+"Sen, yumuşak ge dedin. Yumuşak ge, ke sesinin yumuşamasıyla oluşur.",
+"Sen, te dedin. Te sesi de sert bir ünsüz. çe sesi ona dönüşmez.",
+"Doğru cevap, ce.",
+"İlaç artı ı, ilacı olurken çe sesi yumuşar ve ce olur."
+],
+[
+"Raf hangi sesle bitiyor? Ünlüsü kalın mı, ince mi?",
+"Sen, de dedin. Raf kalın ünlülü ve sert fe ile biter. de iki yönden uymaz.",
+"Sen, te dedin. Te sesi doğru ama a kalın bir ünlü. Ek te olamaz.",
+"Sen, da dedin. Raf sert fe ile biter. Ek de ile başlayamaz.",
+"Doğru cevap, ta.",
+"Rafın sonundaki fe sesi sert, son ünlüsü a kalındır. Doğru biçim rafta olur."
+],
+[
+"İki heceli bir vücut bölümü arıyoruz.",
+"Sen, aln dedin. Aln diye yalın bir sözcük yok. Düşen ünlüyü geri koy.",
+"Sen, alan dedin. Alan başka bir sözcük, yer anlamında.",
+"Sen, anıl dedin. Anıl başka bir sözcük.",
+"Doğru cevap, alın.",
+"Alın artı ım, alnım olurken ikinci hecedeki ı düşer."
+],
+[
+"Gözle yuvarlak ünlülüdür. e daralınca yuvarlak ve ince bir ünlü olur.",
+"Sen, gözliyor dedin. İ düz bir ünlü. ö sesinden sonra yuvarlak ünlü gelir.",
+"Sen, gözleyiyor dedin. Araya ye girmez, son ünlü daralır.",
+"Sen, gözleyor dedin. E, yor ekinden önce olduğu gibi kalmaz.",
+"Doğru cevap, gözlüyor.",
+"Gözle fiilinin sonundaki e, ü sesine daralır."
+],
+[
+"Ada artı a birleşirken iki ünlü yan yana geliyor. Türkçe bunu nasıl çözer?",
+"Sen, Ekin ünlüsünü daraltır dedin. Ekin ünlüsü a olarak kaldı, daralmadı.",
+"Sen, Sert ünsüzü yumuşatır dedin. Ada sözcüğünde yumuşayacak sert ünsüz yok.",
+"Sen, Kökteki ünlüyü düşürür dedin. Ada sözcüğünün iki ünlüsü de yerinde.",
+"Doğru cevap, yeşil yanan şık.",
+"Ada artı ye artı a biçiminde ye, kökün son ünlüsü ile ekin ünlüsü arasına girer."
+],
+[
+"Bu iki sözcük aynı sesle bitiyor ama aynı davranmıyor. Yüksek sesle dene.",
+"Sen, merağı ve kulakı dedin. Tam tersi. Merakı, kulağı denir.",
+"Sen, merakı ve kulakı dedin. Merakı doğru ama kulak yumuşar.",
+"Sen, merağı ve kulağı dedin. Kulağı doğru ama merak sözcüğünde ke sesi korunur.",
+"Doğru cevap, merakı ve kulağı.",
+"Merak sözcüğünde ke sesi korunur. Kulak sözcüğünde ise ke, yumuşak ge olur."
+],
+[
+"Eki te ile başlayan sözcüğü ara.",
+"Sen, bahçede dedin. Bahçede sözcüğünde ek de olarak kaldı.",
+"Sen, çocuklar dedin. Çocuklar sözcüğündeki lar eki değişmez.",
+"Sen, topu dedin. Topu sözcüğündeki ek yalnız bir ünlü.",
+"Doğru cevap, unuttu.",
+"Unut fiili te ile biter. Geçmiş zaman ekinin de sesi te olur. Böylece iki te sesi yan yana gelir."
+],
+[
+"Kökler duy ve duyul. İkisi de hangi tür sesle bitiyor?",
+"Sen, Yalnız duyuluyor dedin. Duyul ünsüzle biter. Daralacak ünlü yok.",
+"Sen, Yalnız duyuyor dedin. Duy ünsüzle biter. Daralacak ünlü yok.",
+"Sen, İkisinde de dedin. İki kök de ünsüzle biter. Aradaki u yardımcı ünlüdür.",
+"Doğru cevap, Hiçbirinde.",
+"Duy ve duyul ünsüzle biter. Bu biçimlerde yor öncesinde a veya e daralmaz."
+],
+[
+"Ret sözcüğünün te sesi ne oldu? Sonra de seslerini say.",
+"Sen, Daralma ve ünlü düşmesi dedin. Ünlü düşmedi, e yerinde. Daralma da yok.",
+"Seçtiğin şık doğru değil. Te sesi sertleşmedi, tersine yumuşadı. Ünsüz de arttı.",
+"Sen, Ünlü türemesi ve daralma dedin. Yeni gelen ses ünlü değil, ünsüz.",
+"Doğru cevap, yeşil yanan şık.",
+"Ret sözcüğünün te sesi de olur. Ayrıca bir de sesi daha ortaya çıkar. Böylece reddetmek biçimi oluşur."
+],
+[
+"Çürütmek için iki te var ama türeme yok diyebilmelisin.",
+"Sen, his artı etmek, hissetmek dedin. Hissetmek sözcüğünde ünsüz gerçekten türemiştir. İki te sesi de yok.",
+"Sen, hak artı ı, hakkı dedin. Hakkı sözcüğünde ünsüz gerçekten türemiştir. İki te sesi de yok.",
+"Sen, af artı etmek, affetmek dedin. Affetmek sözcüğünde ünsüz gerçekten türemiştir. İki te sesi de yok.",
+"Doğru cevap, at artı dı, attı.",
+"Attı sözcüğünde ilk te sesi fiile aittir. İkinci te sesi ise geçmiş zaman ekindeki de sesinin sertleşmesiyle oluşur."
+],
+[
+"Kökün son sesi değişen sözcüğü ara: din, çiçek, saksı, dik.",
+"Sen, dinince dedin. Din kökü aynen duruyor.",
+"Sen, saksıya dedin. Saksı kökü aynen duruyor, araya ye girdi.",
+"Sen, diktik dedin. Dik kökü aynen duruyor, ek sertleşti.",
+"Doğru cevap, çiçeği.",
+"Çiçek, çiçeği biçiminde kökün ke sesi yumuşak ge olur. Saksıya biçiminde ye girer. Diktik sözcüğünde ek sertleşir."
+],
+[
+"Üç işareti sırayla ara: kökte pe, be, ekte de, te, arada ye.",
+"Seçtiğin şık doğru değil. Başladı sözcüğünde ek yumuşak kaldı. Açtı da kaynaştırma değil.",
+"Sen, çocuk ve açtı ve başladı dedin. Çocuk ek almamış, yumuşama yok. Başladı da kaynaştırma değil.",
+"Seçtiğin şık doğru değil. İlk ikisinin yeri ters. Açtı sertleşme, kitabını yumuşamadır.",
+"Doğru cevap, yeşil yanan şık.",
+"Kitap, kitabını biçiminde pe, be olur. Açtı biçiminde ekin de sesi te olur. Okuma ile a arasına ye girer."
+],
+[
+"Ke sesi iki ünlü arasında kalırsa yumuşar.",
+"Sen, sokakı dedin. Ke sesi burada sert kalmaz.",
+"Sen, sokagı dedin. Ge değil. İki ünlü arasında ke sesi başka bir sese dönüşür.",
+"Sen, sokacı dedin. Ce, çe sesinin yumuşak karşılığıdır.",
+"Doğru cevap, sokağı.",
+"Sokak sözcüğünün sonundaki ke, ünlüyle başlayan ek gelince yumuşak ge olur."
+],
+[
+"Te sesinin yumuşak karşılığını düşün.",
+"Sen, kâğıtı dedin. Te sesi ünlüyle başlayan ek alınca burada korunmaz.",
+"Sen, kâğıcı dedin. Ce, çe sesinin yumuşak karşılığıdır.",
+"Sen, kâğığı dedin. Yumuşak ge, ke sesinin yumuşak karşılığıdır.",
+"Doğru cevap, kâğıdı.",
+"Kâğıt sözcüğünün sonundaki te, ünlüyle başlayan ek gelince de olur."
+],
+[
+"Kök değişmez, ek değişir. Süt sert te ile bitiyor.",
+"Sen, sütcü dedin. Kök doğru ama ek ce ile kalamaz.",
+"Sen, südcü dedin. Te, de olmaz. Ek de sertleşmeli.",
+"Sen, südçü dedin. Ek doğru ama kökün te sesi değişmez.",
+"Doğru cevap, sütçü.",
+"Süt sert te ile biter. Bu yüzden meslek eki çü olur."
+],
+[
+"Beyin iki heceli. Ünlüyle başlayan ek gelince ikinci hecedeki dar ünlüye dikkat et.",
+"Sen, beyinim dedin. İkinci hecedeki i burada kalmaz.",
+"Sen, beyinm dedin. Düşmesi gereken ünlü, ekin ünlüsü değil.",
+"Sen, beynım dedin. Ekin ünlüsü ince olmalı: im.",
+"Doğru cevap, beynim.",
+"Beyin artı im birleşirken ikinci hecedeki i düşer ve beynim oluşur."
+],
+[
+"Başla kalın ünlülüdür. a daralınca hangi ses olur?",
+"Sen, başlayor dedin. A, yor ekinden önce olduğu gibi kalmaz.",
+"Sen, başliyor dedin. İ ince bir ünlü. Başla kalın ünlülüdür.",
+"Sen, başlayıyor dedin. Araya ye girmez, son ünlü daralır.",
+"Doğru cevap, başlıyor.",
+"Başla fiilinin sonundaki a, yor ekinden önce ı olur."
+],
+[
+"İki ünlü yan yana kalamaz. Masa artı ı birleşimini yüksek sesle söyle, aradaki sesi dinle.",
+"Sen, şe dedin. Şe, yedişer gibi sayılarda araya girer.",
+"Sen, te dedin. Te sesi Türkçede bu görevi yapmaz.",
+"Sen, re dedin. Re sesi Türkçede bu görevi yapmaz.",
+"Doğru cevap, ye.",
+"Masa ünlüyle biter, ek de ünlüyle başlar. Araya ye girer ve masayı oluşur."
+],
+[
+"Pe sesi yumuşayınca hangi ses olur?",
+"Sen, çorapı dedin. Pe sesi ünlüyle başlayan ek alınca burada korunmaz.",
+"Sen, çoraçı dedin. Çe, pe sesinin karşılığı değildir.",
+"Sen, çoravı dedin. Ve, pe sesinin yumuşak karşılığı değildir.",
+"Doğru cevap, çorabı.",
+"Çorap sözcüğünün sonundaki pe, ünlüyle başlayan ek gelince be olur."
+],
+[
+"Ek ünsüzle başlıyor. Öyleyse kökün pe sesi değişir mi?",
+"Sen, kitapda dedin. Kök doğru ama ek sertleşmeli.",
+"Sen, kitabda dedin. Ek ünsüzle başladığı için pe sesi yumuşamaz. Ek de sertleşmeli.",
+"Sen, kitabta dedin. Ek doğru ama pe sesi yumuşamaz.",
+"Doğru cevap, kitapta.",
+"Kitap sert pe ile bittiği için bulunma eki ta olur."
+],
+[
+"Oğul ve oğlu. Hangi hece kısaldı?",
+"Sen, o dedin. O yerinde, sözcüğün başında.",
+"Sen, yumuşak ge dedin. Yumuşak ge sesi yerinde duruyor.",
+"Sen, le dedin. Le sesi yerinde duruyor.",
+"Doğru cevap, u.",
+"Oğul artı u birleşirken ikinci hecedeki u düşer. Oğlu sözcüğünün sonundaki u eke aittir."
+],
+[
+"Durak hangi sesle bitiyor? Ünlüsü kalın mı?",
+"Sen, da dedin. Durak sert ke ile biter. Ek de ile başlayamaz.",
+"Sen, de dedin. Durak kalın ünlülü ve sert ke ile biter. de iki yönden uymaz.",
+"Sen, te dedin. Te sesi doğru ama ek kalın olmalı.",
+"Doğru cevap, ta.",
+"Durak sert ke ile biter ve son ünlüsü a kalındır. Doğru biçim durakta olur."
+],
+[
+"Ağaç ve ağacın sözcüklerini yan yana söyle.",
+"Sen, şe dedin. Şe, çe sesinin yumuşak karşılığı değildir.",
+"Sen, yumuşak ge dedin. Yumuşak ge zaten sözcüğün içinde var. Soru son sesi soruyor.",
+"Sen, je dedin. Je sesi bu değişimde yer almaz.",
+"Doğru cevap, ce.",
+"Ağaç artı ın birleşirken sondaki çe sesi yumuşar ve ce olur."
+],
+[
+"Karın ve karnım sözcüklerini hecele.",
+"Sen, a dedin. A yerinde, ilk hecede.",
+"Sen, re dedin. Re sesi yerinde duruyor.",
+"Sen, ne dedin. Ne sesi yerinde duruyor.",
+"Doğru cevap, ı.",
+"Karın artı ım birleşirken ikinci hecedeki ı düşer ve karnım oluşur."
+],
+[
+"Eylemin adını söyle: bir şeyi mek.",
+"Sen, isti dedin. Mastarı istimek değil. Dar ünlü sonradan oluştu.",
+"Sen, ist dedin. Mastarı istmek değil. Kökün son ünlüsü eksik kalmış.",
+"Sen, istiy dedin. Ye, yor ekinin kendi sesi.",
+"Doğru cevap, iste.",
+"Fiil iste biçimindedir. Sondaki e, yor ekinden önce i olur."
+],
+[
+"Bahçe artı i. Araya hangi ses girdi?",
+"Sen, be dedin. Be sesi sözcüğün ilk sesi, köke ait.",
+"Sen, he dedin. He köke ait.",
+"Sen, çe dedin. Çe köke ait.",
+"Doğru cevap, ye.",
+"Bahçe ile i arasına ye girer. Diğer ünsüzler sözcüğün kendi sesleridir."
+],
+[
+"İki şeye bak: pe sesi korunmuş mu, ek sertleşmiş mi?",
+"Sen, kasapdan dedin. Kök doğru ama ek sertleşmeli.",
+"Sen, kasabtan dedin. Ek doğru ama kökün pe sesi yumuşamaz.",
+"Sen, kasabdan dedin. Kök yumuşamaz, ek de sertleşmeli.",
+"Doğru cevap, kasaptan.",
+"Kasap sert pe ile bittiği için ayrılma eki tan olur. Ek ünsüzle başladığından pe sesi korunur."
+],
+[
+"Çocuk ve çocuğu sözcüklerini karşılaştır.",
+"Sen, ge dedin. Ge sesi genellikle ne sesinden sonra oluşur: renk, rengi.",
+"Sen, ce dedin. Ce, çe sesinden oluşur. Buradaki ses ke.",
+"Sen, he dedin. He sesi bu değişimde yer almaz.",
+"Doğru cevap, yumuşak ge.",
+"Çocuk artı u birleşirken sondaki ke sesi yumuşar ve yumuşak ge olur."
+],
+[
+"İsim iki heceli. Ek gelince ikinci hecedeki dar ünlüye dikkat et.",
+"Sen, isimim dedin. İkinci hecedeki i kalmaz, düşer.",
+"Sen, isimm dedin. Düşmesi gereken ünlü kökte, ekte değil.",
+"Sen, ismimi dedin. Bu, bir ek daha almış biçim.",
+"Doğru cevap, ismim.",
+"İsim artı im birleşirken ikinci hecedeki i düşer ve ismim oluşur."
+],
+[
+"Dar ile cık arasında bir ünlü duyarsın.",
+"Sen, darcık dedin. Ek doğrudan gelmez, arada bir ünlü duyulur.",
+"Sen, darıcık dedin. Araya giren ünlü ı değil. Yüksek sesle söyle.",
+"Sen, dareçik dedin. E ince bir ünlü. Dar kalın ünlülüdür.",
+"Doğru cevap, daracık.",
+"Dar artı cık birleşirken araya a girer. Bu, ünlü türemesidir."
+],
+[
+"Ek, sözcüğün son sesine uyar.",
+"Sen, Çiçek iki hecelidir dedin. Hece sayısı eki değiştirmez.",
+"Sen, Çiçek ünlüyle biter dedin. Çiçek ünlüyle değil, ke ile biter.",
+"Sen, Çiçek bir bitkidir dedin. Sözcüğün anlamı sesi değiştirmez.",
+"Doğru cevap, yeşil yanan şık.",
+"Çiçeğin sonundaki sert ke, ekin başındaki ce sesinin çe olmasını gerektirir."
+],
+[
+"Ekin ünlüyle başladığı sözcüğü ara.",
+"Sen, dolapta dedin. Ta eki ünsüzle başlar, pe sesi korundu.",
+"Sen, dolaplar dedin. Lar eki ünsüzle başlar, pe sesi korundu.",
+"Sen, dolapsız dedin. Sız eki ünsüzle başlar, pe sesi korundu.",
+"Doğru cevap, dolabım.",
+"Dolap artı ım, dolabım örneğinde pe, be olur. Diğer sözcüklerde ek ünsüzle başladığı için pe sesi korunur."
+],
+[
+"Vücudumuzun bir bölümü. İki heceli söyle.",
+"Sen, göğs dedin. Göğs diye yalın bir sözcük yok. Düşen ünlüyü geri koy.",
+"Sen, göğ dedin. Göğ sözcüğün yalnız bir parçası.",
+"Sen, göğsü dedin. Göğsü hâlâ ek taşıyor.",
+"Doğru cevap, göğüs.",
+"Göğüs sözcüğünün ikinci hecesindeki ü düşünce göğs biçimi kalır."
+],
+[
+"Oyna fiilinin ilk ünlüsü o. Daralan ünlü ona uyup yuvarlak olur.",
+"Sen, oynayor dedin. A, yor ekinden önce olduğu gibi kalmaz.",
+"Sen, oynıyor dedin. I düz bir ünlü. o sesinden sonra yuvarlak dar ünlü gelir.",
+"Sen, oynüyor dedin. Ü ince bir ünlü. Oyna kalın ünlülüdür.",
+"Doğru cevap, oynuyor.",
+"Oyna fiilinin sonundaki a, yor ekinden önce u olur."
+],
+[
+"Hangi ad ünlüyle bitiyor?",
+"Sen, evi dedin. Ev ünsüzle biter.",
+"Sen, okula dedin. Okul ünsüzle biter.",
+"Sen, kalemi dedin. Kalem ünsüzle biter.",
+"Doğru cevap, arabaya.",
+"Araba ünlüyle bittiği için a ekinden önce ye gelir. Ev, okul ve kalem ünsüzle biter."
+],
+[
+"Hepsi sert ünsüzle bitiyor. Eki de ile yazılanı bul.",
+"Sen, sepette dedin. Doğru yazılmış. Sepet sert te ile biter.",
+"Sen, dolapta dedin. Doğru yazılmış. Dolap sert pe ile biter.",
+"Sen, ağaçta dedin. Doğru yazılmış. Ağaç sert çe ile biter.",
+"Doğru cevap, kitapda.",
+"Kitap sert pe ile biter. Doğru yazım kitapta olur."
+],
+[
+"Ke sesi bu kez ne sesinden sonra geliyor. Yüksek sesle söyle.",
+"Sen, renki dedin. Ke sesi burada sert kalmaz.",
+"Sen, renği dedin. Ke, ne sesinden sonra yumuşak ge olmaz.",
+"Sen, renci dedin. Ce sesi bu değişimde yer almaz.",
+"Doğru cevap, rengi.",
+"Renk sözcüğünde ke, ne sesinden sonra geldiği için ge olur."
+],
+[
+"Eksiz hâli iki heceli olanı ara.",
+"Sen, evim dedin. Ev tek hecelidir.",
+"Sen, gözüm dedin. Göz tek hecelidir.",
+"Sen, elim dedin. El tek hecelidir.",
+"Doğru cevap, burnum.",
+"Burun artı um, burnum olurken ikinci hecedeki u düşer."
+],
+[
+"İkinci sözcük etmek. Baştaki sözcük sanı anlamına gelir.",
+"Sen, zanne artı etmek dedin. İlk sözcük tek ne ile biter. İkinci ne sesi sonradan geldi.",
+"Sen, zann artı itmek dedin. Çift ne sesi birleşince oluştu. İtmek de başka bir fiil.",
+"Sen, zar artı etmek dedin. Zar başka bir sözcük.",
+"Doğru cevap, zan artı etmek.",
+"Zan ve etmek birleşirken bir ne sesi daha ortaya çıkar. Bu, ünsüz türemesidir."
+],
+[
+"Söyle yuvarlak ünlülüdür. Daralan ses de yuvarlak olur.",
+"Sen, söyleyor dedin. E olduğu gibi kalmaz, daralır.",
+"Sen, söyliyor dedin. İ düz bir ünlü. ö sesinden sonra yuvarlak ünlü gelir.",
+"Sen, söyleyiyor dedin. Araya ye girmez, son ünlü daralır.",
+"Doğru cevap, söylüyor.",
+"Söyle fiilinin sonundaki e, yor ekinden önce ü olur."
+],
+[
+"Köklerden yalnız biri ünlüyle bitiyor.",
+"Sen, geliyor dedin. Gel ünsüzle biter.",
+"Sen, bakıyor dedin. Bak ünsüzle biter.",
+"Sen, gülüyor dedin. Gül ünsüzle biter.",
+"Doğru cevap, bekliyor.",
+"Bekle fiilinin e sesi i olur. Gel, bak ve gül ünsüzle biter."
+],
+[
+"Üç sözcüğün son seslerine bak: pe, te, fe.",
+"Sen, Hepsi de ile başlar dedin. Üçü de sert ünsüzle biter. Ekler de ile başlayamaz.",
+"Seçtiğin şık doğru değil. Yalnız biri değil, üç son ses de sert.",
+"Seçtiğin şık doğru değil. Pe, te ve fe seslerinin hepsi sert.",
+"Doğru cevap, Hepsi te ile başlar.",
+"Sözcükler sert pe, te ve fe ile biter. Doğru yazımlar dolapta, sepette ve rafta olur."
+],
+[
+"Her birine ünlü ekle: topu gibi. Hangisi değişiyor?",
+"Sen, top dedin. Topu biçiminde pe sesi korunur.",
+"Sen, ip dedin. İpi biçiminde pe sesi korunur.",
+"Sen, süt dedin. Sütü biçiminde te sesi korunur.",
+"Doğru cevap, kitap.",
+"Kitap, kitabı olur. Topu, ipi ve sütü biçimlerinde son ünsüz korunur."
+],
+[
+"Bu vücut bölümlerinin hepsi, ek alınca ikinci hecesini kısaltır.",
+"Sen, ağızım dedin. İkinci hecedeki ı düşmeliydi: ağzım.",
+"Sen, burunum dedin. İkinci hecedeki u düşmeliydi: burnum.",
+"Sen, boyunum dedin. İkinci hecedeki u düşmeliydi: boynum.",
+"Doğru cevap, alnım.",
+"Alın artı ım, alnım olur. Diğerlerinin doğrusu ağzım, burnum ve boynum biçimindedir."
+],
+[
+"Önce kökü bul: halı. Geriye ne kaldı?",
+"Sen, halıy artı a dedin. Ye köke ait değil. Sözcük halı.",
+"Sen, hal artı ıya dedin. Kök hal değil, halı.",
+"Sen, ha artı lıya dedin. Kök ha değil, halı.",
+"Doğru cevap, halı artı ye artı a.",
+"Halı ünlüyle biter, a da ünlüdür. İkisinin arasına ye girer."
+],
+[
+"Kökü pe, çe, te sesi veya ke ile biten sözcüğü ara.",
+"Sen, postaya dedin. Postaya sözcüğünde yumuşama değil, kaynaştırma var.",
+"Sen, verdim dedin. Verdim sözcüğünde değişen ses yok.",
+"Sen, Hiçbirinde dedin. Bir sözcükte var. Mektup nasıl değişmiş?",
+"Doğru cevap, mektubu.",
+"Mektup artı u, mektubu olurken pe, be olur. Postaya sözcüğünde ye sesi kaynaştırma ünsüzüdür."
+],
+[
+"Geç sert çe ile bitiyor. Hem kökü hem eki kontrol et.",
+"Sen, geçdi dedin. Kök doğru ama ek sertleşmeli.",
+"Sen, gecti dedin. Ek doğru ama kökün çe sesi değişmez.",
+"Sen, gecdi dedin. Kökün çe sesi değişmez, ek de sertleşmeli.",
+"Doğru cevap, geçti.",
+"Geç sert çe ile bittiği için ekin başındaki de, te olur."
+],
+[
+"Küçük, küçücük olurken ne olduysa burada da o olur.",
+"Sen, sıcakcık dedin. Kökün son ke sesi burada kalmaz.",
+"Sen, sıcağcık dedin. Ke sesi yumuşamaz, tamamen düşer.",
+"Sen, sıcakçık dedin. Ek sertleşmez, çünkü önce ke sesi düşer.",
+"Doğru cevap, sıcacık.",
+"Sıcak sözcüğünün sonundaki ke sesi düşer ve sıcacık oluşur. Bu, ünsüz düşmesidir."
+],
+[
+"Yedi artı er. İki ünlüyü ayıran sese bak.",
+"Sen, ye dedin. Ye sesi bu görevi yapabilir ama bu sözcükte ye zaten kökte.",
+"Sen, se dedin. Se, arabası gibi sözcüklerde araya girer.",
+"Sen, ne dedin. Ne, kapının gibi sözcüklerde araya girer.",
+"Doğru cevap, şe.",
+"Yedi artı şe artı er biçiminde şe, iki ünlünün arasına girer."
+],
+[
+"Kapı artı ın. Arada ne kaldı?",
+"Sen, pe dedin. Pe sesi kökün kendi sesi.",
+"Sen, ye dedin. Ye, kapıya ve kapıyı sözcüklerinde araya girer.",
+"Sen, se dedin. Se, kapısı sözcüğünde araya girer.",
+"Doğru cevap, ne.",
+"Kapı ile ın arasına ne girer: kapı artı ne artı ın."
+],
+[
+"Her sözcüğün eksiz hâlini bul ve değişen harfi yaz.",
+"Sen, kitabı ve ağacı dedin. Kitabı pe, be, ağacı çe, ce sesi değişimidir.",
+"Sen, kanadı ve sokağı dedin. Kanadı te, de, sokağı ke, yumuşak ge sesi değişimidir.",
+"Sen, ağacı ve rengi dedin. Ağacı çe, ce, rengi ke, ge sesi değişimidir.",
+"Doğru cevap, kitabı ve dolabı.",
+"Kitap ve dolap sözcüklerinin ikisinde de pe, be olur."
+],
+[
+"Bulunma ekine bak. Sert ünsüzden sonra de kalmış mı?",
+"Sen, Parkta oynadık dedin. Park sert ke ile biter, ta doğru.",
+"Sen, Sınıfta kaldık dedin. Sınıf sert fe ile biter, ta doğru.",
+"Sen, Köyde gezdik dedin. Köy yumuşak ye ile biter, de doğru.",
+"Doğru cevap, Uçakda uyuduk.",
+"Uçak sert ke ile biter. Doğru yazım uçakta olur. Köy yumuşak ye ile bittiği için köyde doğrudur."
+],
+[
+"Kökler gel, başla, gül, uyu. Hangisi a ile bitiyor?",
+"Sen, geliyor dedin. Gel ünsüzle biter.",
+"Sen, gülüyor dedin. Gül ünsüzle biter.",
+"Sen, uyuyor dedin. Uyu fiilinin u sesi zaten dar.",
+"Doğru cevap, başlıyor.",
+"Başla fiilinin a sesi ı olur. Uyu fiilinin u sesi zaten dardır. Gel ve gül ünsüzle biter."
+],
+[
+"Dört sözcüğü de ı, i ekiyle söyle. Hangisi hâlâ üç heceli?",
+"Sen, resim dedin. Resim, resmi olur, i düşer.",
+"Sen, vakit dedin. Vakit, vakti olur, i düşer.",
+"Sen, şekil dedin. Şekil, şekli olur, i düşer.",
+"Doğru cevap, kitap.",
+"Kitabı biçiminde yalnızca pe sesi yumuşar. Resmi, vakti ve şekli biçimlerinde birer ünlü düşer."
+],
+[
+"Kökleri bul: az, minik, ufak, küçük. Hangisinde fazladan ünlü var?",
+"Sen, minicik dedin. Minik sözcüğünün ke sesi düşmüş. Ünlü artmamış.",
+"Sen, ufacık dedin. Ufak sözcüğünün ke sesi düşmüş. Ünlü artmamış.",
+"Sen, küçücük dedin. Küçük sözcüğünün ke sesi düşmüş. Ünlü artmamış.",
+"Doğru cevap, azıcık.",
+"Az artı cık, azıcık olurken araya ı girer. Diğer üç sözcükte kökün son ke sesi düşer."
+],
+[
+"Kökü ke ile biten sözcüğü ara.",
+"Sen, biricik dedin. Bir artı cik arasında i türemiş.",
+"Sen, daracık dedin. Dar artı cık arasında a türemiş.",
+"Sen, azıcık dedin. Az artı cık arasında ı türemiş.",
+"Doğru cevap, alçacık.",
+"Alçak artı cık, alçacık olurken ke sesi düşer. Diğer sözcüklerde ünlü türer."
+],
+[
+"Emir iki heceli. Emretmek derken ne kayboldu?",
+"Sen, Ünsüz türemesi dedin. Yeni ünsüz gelmedi.",
+"Sen, Ünlü daralması dedin. Daralmada ünlü değişir. Burada ünlü kayboldu.",
+"Sen, Ünsüz sertleşmesi dedin. Sertleşen bir ünsüz yok.",
+"Doğru cevap, Ünlü düşmesi.",
+"Emir artı etmek birleşirken ikinci hecedeki i düşer ve emretmek oluşur."
+],
+[
+"Her adın eksiz hâlini düşün. Hangisinin son sesi hiç değişmemiş?",
+"Sen, Kanadı kırıldı dedin. Kanat, kanadı olurken te sesi yumuşadı.",
+"Sen, Dolabı topladı dedin. Dolap, dolabı olurken pe sesi yumuşadı.",
+"Sen, Ağacı suladı dedin. Ağaç, ağacı olurken çe sesi yumuşadı.",
+"Doğru cevap, Sepeti doldurdu.",
+"Sepet artı i, sepeti olurken te sesi korunur. Kanadı, dolabı ve ağacı sözcüklerinde yumuşama vardır."
+],
+[
+"Çöp artı cü. İki parçadan hangisi değişti?",
+"Sen, Kök yumuşamıştır dedin. Kök çöp olarak kaldı.",
+"Sen, Ünlü düşmüştür dedin. Ünlü sayısı azalmadı.",
+"Sen, Ünsüz türemiştir dedin. Yeni ünsüz gelmedi, var olan ce sesi değişti.",
+"Doğru cevap, Ek sertleşmiştir.",
+"Çöp sert pe ile biter. Ekin ce sesi çe olur, kök değişmez."
+],
+[
+"Araba artı ı. Araya giren sesi bul.",
+"Sen, be dedin. Be sesi kökün kendi sesi.",
+"Sen, re dedin. Re sesi kökün kendi sesi.",
+"Sen, ye dedin. Ye, arabaya ve arabayı sözcüklerinde araya girer.",
+"Doğru cevap, se.",
+"Araba artı se artı ı biçiminde se, iki ünlünün arasına girer."
+],
+[
+"Biri ünlüyle, biri ünsüzle bitiyor.",
+"Seçtiğin şık doğru değil. Gel ünsüzle biter, daralacak ünlüsü yok.",
+"Seçtiğin şık doğru değil. Gel ünsüzle biter. Yalnız biri daralır.",
+"Seçtiğin şık doğru değil. Anla, anlıyor olurken a, ı oldu.",
+"Doğru cevap, yeşil yanan şık.",
+"Anla, anlıyor olurken a, ı olur. Gel ünsüzle biter, geliyor biçiminde daralan ünlü yoktur."
+],
+[
+"Her birine ı, i, u ekle ve yüksek sesle söyle.",
+"Sen, kanat dedin. Kanat, kanadı olur.",
+"Sen, kilit dedin. Kilit, kilidi olur.",
+"Sen, yoğurt dedin. Yoğurt, yoğurdu olur.",
+"Doğru cevap, bulut.",
+"Bulut, bulutu olur, te sesi korunur. Kanadı, kilidi ve yoğurdu biçimlerinde te sesi yumuşar."
+],
+[
+"Üç kökün son sesine bak: ke, ke, te.",
+"Sen, Hiçbiri dedin. Üç kök de sert ünsüzle biter, ce kalamaz.",
+"Sen, Biri dedin. Yalnız biri değil. Üç ek de ce ile yazılmış.",
+"Sen, İkisi dedin. Üç kökün de son sesi sert.",
+"Doğru cevap, Üçü.",
+"Üçü de sert ünsüzle bitiyor. Doğru yazımlar fıstıkçı, gözlükçü ve tostçu olur."
+],
+[
+"Eksiz hâli iki heceli olup kısalanı ara.",
+"Sen, çanta dedin. Çanta ek almamış.",
+"Sen, gözünde dedin. Göz tek hecelidir, ünlüsü duruyor.",
+"Sen, gözlük dedin. Gözlük sözcüğünde düşen ünlü yok.",
+"Doğru cevap, omzunda.",
+"Omuz, omzu olurken ikinci hecedeki u düşer. Göz tek hecelidir ve ünlüsünü korur."
+],
+[
+"Eki çıkar. ye sesi hâlâ duruyorsa köke aittir.",
+"Sen, kapıyı dedin. Kök kapı. ye sesi sonradan geldi.",
+"Sen, halıya dedin. Kök halı. ye sesi sonradan geldi.",
+"Sen, bahçeye dedin. Kök bahçe. ye sesi sonradan geldi.",
+"Doğru cevap, köyü.",
+"Köy sözcüğünün ye sesi köke aittir. Diğerlerinde ye, iki ünlüyü bağlar."
+],
+[
+"Üç adı eksiz söyle: ekmek, reçel, bardak.",
+"Sen, Hiç dedin. Ekmeği sözcüğünde ke, yumuşak ge oldu.",
+"Sen, Bir dedin. Ekmeği tek değil, bir sözcük daha var.",
+"Sen, Üç dedin. Reçel le ile biter. Onda ke sesi yok.",
+"Doğru cevap, İki.",
+"Ekmek, ekmeği ve bardak, bardağı olur. Reçel le ile bittiği için reçeli biçiminde yumuşama yoktur."
+],
+[
+"Ayır ve ayrıl. Kökün ikinci hecesine ne oldu?",
+"Sen, Ünsüz düşmesi dedin. Ünsüzler yerinde: ye ve re sesi duruyor.",
+"Sen, Ünlü daralması dedin. Daralmada ünlü değişir. Burada ünlü kayboldu.",
+"Sen, Ünsüz sertleşmesi dedin. Sertleşen bir ünsüz yok.",
+"Doğru cevap, Ünlü düşmesi.",
+"Ayır artı ıl, ayrıl olurken kökün ikinci hecesindeki ı düşer."
+],
+[
+"Hakkı, hissi, sırrı. Son ünsüzleri say.",
+"Sen, Son ünsüz düşer dedin. Ünsüz eksilmedi, arttı.",
+"Sen, Son ünsüz yumuşar dedin. Ses başka bir sese dönüşmedi, ikiye çıktı.",
+"Sen, İlk ünlü daralır dedin. İlk ünlü değişmedi.",
+"Doğru cevap, yeşil yanan şık.",
+"Hakkı, hissi ve sırrı biçimleri oluşur. Üçünde de ünsüz türemesi vardır."
+],
+[
+"Hangi fiil zaten dar ünlüyle bitiyor? Dar ünlüler: ı, i, u, ü.",
+"Sen, topla dedin. Topla, topluyor olur, a daralır.",
+"Sen, bekle dedin. Bekle, bekliyor olur, e daralır.",
+"Sen, ara dedin. Ara, arıyor olur, a daralır.",
+"Doğru cevap, oku.",
+"Oku fiilinin u sesi zaten dardır. Topluyor, bekliyor ve arıyor biçimlerinde geniş ünlü daralır."
+],
+[
+"Yüksek artı el. Kökün son sesini yükselmek içinde ara.",
+"Sen, Ünlü düşmesi dedin. Ünlüler eksilmedi: yü ksel.",
+"Sen, Ünsüz türemesi dedin. Yeni ünsüz gelmedi.",
+"Sen, Ünlü daralması dedin. Değişen bir ünlü yok.",
+"Doğru cevap, Ünsüz düşmesi.",
+"Yüksek sözcüğünün sonundaki ke, el eki gelince düşer."
+],
+[
+"Yüklemlere bak: kalk ve çık. Son sesleri nasıl?",
+"Sen, Hiç dedin. İki yüklemde de ek te ile başlıyor.",
+"Sen, Bir dedin. Kalktı ve çıktı, ikisinde de aynı olay var.",
+"Sen, Üç dedin. Yalnız iki yüklem var. Odadan sözcüğündeki ek geçmiş zaman eki değil.",
+"Doğru cevap, İki.",
+"Kalk ve çık sert ke ile biter. Kalktı ve çıktı sözcüklerinde ekin de sesi te olur."
+],
+[
+"Tek heceli sözcüğe dikkat et.",
+"Sen, çubuk dedin. Çubuk, çubuğu olur.",
+"Sen, yaprak dedin. Yaprak, yaprağı olur.",
+"Sen, kapak dedin. Kapak, kapağı olur.",
+"Doğru cevap, ok.",
+"Ok, oku olur, ke sesi korunur. Çubuğu, yaprağı ve kapağı biçimlerinde ke, yumuşak ge olur."
+],
+[
+"Kayıt ile kayd arasındaki iki farkı bul. Biri ünlüde, biri ünsüzde.",
+"Sen, Daralma ve sertleşme dedin. Daralan ünlü yok, ı kayboldu. te sesi de sertleşmedi, yumuşadı.",
+"Seçtiğin şık doğru değil. Yeni ünsüz gelmedi, ünlü de daralmadı.",
+"Seçtiğin şık doğru değil. Te sesi düşmedi, de olarak duruyor.",
+"Doğru cevap, Ünlü düşmesi ve yumuşama.",
+"Kayıt, kayd bölümünde ı düşer ve te, de olur."
+],
+[
+"Eksiz hâli top, ip, kap, süt. Hangisinin son sesi değişmiş?",
+"Sen, topu dedin. Top, topu olurken pe sesi korunur.",
+"Sen, ipi dedin. İp, ipi olurken pe sesi korunur.",
+"Sen, sütü dedin. Süt, sütü olurken te sesi korunur.",
+"Doğru cevap, kabı.",
+"Kap, kabı olurken pe, be olur. Topu, ipi ve sütü biçimlerinde son ünsüz korunur."
+],
+[
+"Köklerin ikisi de a veya e ile bitmeli.",
+"Sen, geliyor ve arıyor dedin. Arıyor uygun ama gel ünsüzle biter.",
+"Sen, okuyor ve dinliyor dedin. Dinliyor uygun ama oku zaten dar ünlüyle biter.",
+"Sen, koşuyor ve gülüyor dedin. Koş ve gül ünsüzle biter.",
+"Doğru cevap, bekliyor ve anlıyor.",
+"Bekle fiilinde e, i olur. Anla fiilinde a, ı olur. Diğer ikililerde en az bir fiilde daralma yoktur."
+],
+[
+"Çift ünsüzü olmayan sözcüğü ara.",
+"Sen, affetmek dedin. Af artı etmek birleşirken bir fe sesi türedi.",
+"Sen, hissetmek dedin. His artı etmek birleşirken bir se sesi türedi.",
+"Sen, reddetmek dedin. Ret artı etmek birleşirken ses yumuşadı ve ikiye çıktı.",
+"Doğru cevap, kaybolmak.",
+"Kayıp artı olmak birleşirken ı düşer ve pe sesi yumuşar. Diğer sözcüklerde fe, se ve de sesleri ikiye çıkar."
+],
+[
+"Dört vücut bölümünü eksiz söyle: burun, ağız, saç, alın.",
+"Sen, Bir dedin. Birden fazla var. İki heceli olanları say.",
+"Sen, İki dedin. Biri gözden kaçmış. İki heceli olanları yeniden say.",
+"Sen, Dört dedin. Saç tek hecelidir. Onda düşen ünlü yok.",
+"Doğru cevap, Üç.",
+"Burun, burnu, ağız, ağzı ve alın, alnı olurken birer ünlü düşer. Saç tek hecelidir, değişmez."
+],
+[
+"Genç artı cik. çe sesi ne oldu, araya ne girdi?",
+"Seçtiğin şık doğru değil. Çe zaten sert, burada yumuşadı. Ünlü de düşmedi, geldi.",
+"Sen, Ünsüz düşmesi ve daralma dedin. Ünsüz düşmedi, çe sesi ce oldu.",
+"Sen, Daralma ve kaynaştırma dedin. Daralan ünlü yok. Araya giren ses ünsüz değil.",
+"Doğru cevap, yeşil yanan şık.",
+"Genç sözcüğünün çe sesi ce olur. Kök ile ek arasında e sesi türer."
+],
+[
+"Bit artı di birleşimini yap. İki te sesi ayrı ayrı nereden geliyor?",
+"Sen, Kökün te sesi türemiştir dedin. Yeni te sesi türemedi. İkinci te sesi ekten geliyor.",
+"Seçtiğin şık doğru değil. Te sesi kaynaştırma ünsüzü değildir.",
+"Seçtiğin şık doğru değil. Bit fiilinde düşen ünlü yok.",
+"Doğru cevap, yeşil yanan şık.",
+"Bit artı di, bitti olur. İlk te köke, ikinci te sesi sertleşen geçmiş zaman ekine aittir."
+],
+[
+"Kök ve eki birleştir. Hiç harf değişmeyen hangisi?",
+"Sen, yurtta dedin. Yurt artı da, yurtta olurken ek sertleşti.",
+"Sen, gözlüğü dedin. Gözlük artı ü, gözlüğü olurken ke sesi yumuşadı.",
+"Sen, özlüyor dedin. Özle, özlüyor olurken e daraldı.",
+"Doğru cevap, okudu.",
+"Oku artı du, okudu olurken hiçbir ses değişmez. Diğerlerinde sırasıyla sertleşme, yumuşama ve daralma vardır."
+],
+[
+"İki adı eksiz söyle: oğul ve resim.",
+"Sen, Hiç dedin. İki adın da ikinci hecesi kısaldı.",
+"Sen, Bir dedin. Biri gözden kaçmış. İki ada da bak.",
+"Sen, Üç dedin. Gördüm sözcüğünde düşen ünlü yok.",
+"Doğru cevap, İki.",
+"Oğul, oğlu olurken u, resim, resmi olurken i düşer. Toplam iki ünlü düşmüştür."
+],
+[
+"Her sözcüğü köküne ayır: süt, inek, ahır, sağ.",
+"Seçtiğin şık doğru değil. Sütçü sözcüğünde yumuşayan ses yok, ek sertleşti. Sağ de ünsüzle biter.",
+"Seçtiğin şık doğru değil. İneği sözcüğünde araya ses girmedi. Ahırda da ek yumuşak kaldı.",
+"Seçtiğin şık doğru değil. Ahır sözcüğünün iki ünlüsü de yerinde. Sağ ünsüzle biter.",
+"Doğru cevap, yeşil yanan şık.",
+"Süt sert te ile bittiği için ek çü olur. İnek, ineği olurken ke, yumuşak ge olur. Sağ ünsüzle bittiğinden daralma yoktur."
+],
+[
+"Kökler kulak, ağrı, burun, ak. Daralma için kök a veya e ile bitmeli.",
+"Sen, Yumuşama ve daralma dedin. Yumuşama var ama hiçbir fiil geniş ünlüyle bitmiyor.",
+"Sen, Daralma ve ünlü düşmesi dedin. Ünlü düşmesi var ama daralma yok.",
+"Sen, Sertleşme ve daralma dedin. Sert ünsüzden sonra sertleşen bir ek yok. Daralma da yok.",
+"Doğru cevap, Yumuşama ve ünlü düşmesi.",
+"Kulak, kulağı yumuşama, burun, burnu ünlü düşmesidir. Ağrı dar ünlüyle, ak ünsüzle bittiği için daralma yoktur."
+],
+[
+"Dört kök: aş, tabak, masa, bırak. Sırayla incele.",
+"Seçtiğin şık doğru değil. Aşçı sözcüğünde yumuşama değil, ek sertleşmesi var.",
+"Seçtiğin şık doğru değil. Ortadaki ikisinin yeri ters. Tabağı yumuşama, masaya kaynaştırmadır.",
+"Seçtiğin şık doğru değil. Aşçı sözcüğünde daralma yok, ek sertleşti.",
+"Doğru cevap, yeşil yanan şık.",
+"Aşçı ek sertleşmesi, tabağı ke, yumuşak ge sesi yumuşaması, masaya ye ile kaynaştırma, bıraktı ek sertleşmesidir."
+]
+],
+"G": {
+"hos": "Merhaba, ben Tını! Takıldığında ipucu verir, her cevabı anlatırım. Hazırsan başlayalım!",
+"tekrar": "Tekrar merhaba! Yarışma kaldığı yerden devam edebilir.",
+"kim1": "Sıra kimde? Adına dokun ya da seçimi bana bırak.",
+"kim2": "Sıra kimde? Adını yaz, birlikte sahneye çıkalım.",
+"sahne": "Sahne senin!",
+"o1": "Hoş geldin! Doğru şıkka dokun. Takılırsan aşağıdaki düğmeden ipucu iste.",
+"o4": "Bu ilk baraj sorusu. Bilirsen beş bin puan garanti olur.",
+"o8": "İkinci baraj! Bilirsen seksen bin puan garanti olur.",
+"o12": "Son soru! Bunu bilirsen bir milyon puan senin.",
+"o5": "Barajı geçtin! Sorular zorlaşıyor ama süren de uzadı.",
+"o9": "Artık ustalık sorularındayız. Derin bir nefes al.",
+"a0": "Acele etme, önce soruyu dikkatle oku.",
+"a1": "Sözcüğün eksiz hâlini düşünmek hep işe yarar.",
+"a2": "Emin olmadığın şıkları kafanda ele.",
+"a3": "Şıkları içinden yüksek sesle söyle, kulağın sana yardım eder.",
+"a4": "Kökü bul, eki ayır, sonra karar ver.",
+"a5": "Bunu yapabilirsin, ben buradayım.",
+"n0": "Süren azalıyor. Eminsen onayla!",
+"half": "Süren azalıyor. Yarı yarıya jokerin hâlâ duruyor!",
+"poll": "Süren azalıyor. Sınıfa sor jokerin hâlâ duruyor!",
+"friend": "Süren azalıyor. Arkadaşına danış jokerin hâlâ duruyor!",
+"n1": "Son on saniye! En mantıklı şıkkı seç.",
+"c0": "Eminsen, evet son kararım düğmesine dokun.",
+"c1": "Son kararın bu mu?",
+"c2": "Emin misin? Bir daha düşün.",
+"c3": "Cevabını kilitleyelim mi?",
+"yeni": "Tamam, yeniden düşünelim.",
+"yari": "İki yanlış şıkkı eledim. Şimdi kalan ikisini karşılaştır.",
+"oy": "Sınıf oyunu verdi. Ama son söz senin.",
+"p0": "Harika!",
+"p1": "Tam isabet!",
+"p2": "Süpersin!",
+"p3": "İşte bu!",
+"p4": "Çok iyi!",
+"p5": "Bravo!",
+"sure": "Süre doldu.",
+"r1": "İnanılmaz! On iki soruyu da bildin. Seninle gurur duyuyorum!",
+"r2": "Tebrikler! Çok güzel yarıştın.",
+"r3": "Üzülme. Bugün bir kuralı daha öğrendin. Bir dahaki sefere daha ileri gideriz!",
+"b1": "İşte sıralama! Zirvedekini kim geçecek?",
+"b2": "Zirve hâlâ boş. İlk barajı kim geçecek?",
+"b3": "Zirve boş. İlk sen çık!"
+}
+}
