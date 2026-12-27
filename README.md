@@ -1,3 +1,5 @@
+<img src="logo/logo.png" alt="Ses Olayları Milyoneri" width="480">
+
 # Ses Olayları Milyoneri
 
 6. sınıf Türkçe ses olayları için akıllı tahtada oynanan, milyoner tarzı bilgi yarışması. 3D anlatıcı Tını yarışmacıyı yönlendirir, ipucu verir ve verilen cevaba göre doğrusunu konuşma balonunda anlatır.
