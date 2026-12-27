@@ -8,7 +8,7 @@
 
 - 144 soru, 144 ipucu ve her yanlış şık için ayrı açıklama
 - 12 basamak, 4. ve 8. soruda baraj, 30, 45 ve 60 saniyelik geri sayım
-- Jokerler: Yarı yarıya, Sınıfa sor, Arkadaşına danış. Her yarışmacıya 3 ipucu
+- Dört joker: Yarı yarıya, Telefon, Seyirci ve ikinci barajdan sonra açılan Çift cevap. Her yarışmacıya 3 ipucu
 - Sınıf listesi, rastgele yarışmacı seçimi, sıralama ve sertifika
 
 ## İnternetsiz kullanım
