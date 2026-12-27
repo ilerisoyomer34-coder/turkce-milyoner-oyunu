@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Ses Olayları Milyoneri",
+  "short_name": "Ses Milyoneri",
+  "description": "6. sınıf Türkçe ses olayları bilgi yarışması",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#0e0505",
+  "theme_color": "#0e0505",
+  "icons": [
+    {"src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "ikon/maske-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "ikon/maske-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
